@@ -6,8 +6,11 @@
     <TextView style="@style/paragraph" android:text="@string/bigrams_description"/>
     <Button style="@style/paragraph" android:text="@string/bigrams_download" android:onClick="download_bigrams" android:layout_width="wrap_content"/>
     <Button style="@style/paragraph" android:text="@string/bigrams_import" android:onClick="import_bigrams" android:layout_width="wrap_content"/>
-    <TextView style="@style/paragraph" android:text="@string/dictionaries_from_internet"/>
-    <juloo.keyboard2.dict.DictionaryListView device_locales="true" style="@style/dictionary_list_view"/>
-    <juloo.keyboard2.dict.DictionaryListView device_locales="false" style="@style/dictionary_list_view"/>
+    <TextView style="@style/paragraph" android:text="@string/dictionaries_installed"/>
+    <juloo.keyboard2.dict.DictionaryListView android:id="@+id/dictionaries_list_installed" content="installed" style="@style/dictionary_list_view"/>
+    <Button android:id="@+id/dictionaries_import_button" style="@style/dictionary_import_button" android:text="@string/dictionaries_import_button"/>
+    <TextView style="@style/paragraph" android:text="@string/dictionaries_available"/>
+    <juloo.keyboard2.dict.DictionaryListView android:id="@+id/dictionaries_list_locales" content="locales" style="@style/dictionary_list_view"/>
+    <juloo.keyboard2.dict.DictionaryListView android:id="@+id/dictionaries_list_all" content="all" style="@style/dictionary_list_view"/>
   </LinearLayout>
 </ScrollView>
